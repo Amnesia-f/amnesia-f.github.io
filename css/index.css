@@ -20543,6 +20543,7 @@ html.hide-aside .layout > div:first-child {
 
 /* 分类目录条、标签目录条 */
 #catalog-bar {
+  display: none !important; /* 强制隐藏，加上 !important 确保不被覆盖 */
   border-radius: var(--anzhiyu-border-radius);
   display: flex;
   border: var(--anzhiyu-border-radius);
